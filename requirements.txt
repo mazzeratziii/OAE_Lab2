@@ -1,0 +1,16 @@
+beautifulsoup4==4.13.4
+markdownify==1.1.0
+requests==2.32.5
+numpy==2.2.6
+pydantic==2.11.9
+python-dotenv==1.1.1
+langchain-core==0.3.79
+langchain-openai==0.3.31
+openai==1.101.0
+sentence-transformers==5.1.0
+transformers==4.55.4
+huggingface-hub==0.34.4
+rank-bm25==0.2.2
+regex==2025.9.1
+tiktoken==0.11.0
+torch==2.8.0
